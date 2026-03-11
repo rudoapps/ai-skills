@@ -1,0 +1,5 @@
+{
+  "name": "hexagonal-python",
+  "version": "1.0.0",
+  "description": "Hexagonal architecture (Ports & Adapters) for Python projects using FastAPI for driving and Django for driven (ORM, admin, migrations)."
+}

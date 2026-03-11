@@ -1,0 +1,20 @@
+{
+  "name": "rudo-skills",
+  "owner": {
+    "name": "Rudo"
+  },
+  "plugins": [
+    {
+      "name": "git-flow",
+      "source": "./plugins/git-flow",
+      "description": "Git-flow branching model with raw git commands, --no-ff merges, automatic version tagging, conventional commits, and ticket ID branch naming.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "hexagonal-python",
+      "source": "./plugins/hexagonal-python",
+      "description": "Hexagonal architecture (Ports & Adapters) for Python projects using FastAPI for driving and Django for driven (ORM, admin, migrations).",
+      "version": "1.0.0"
+    }
+  ]
+}

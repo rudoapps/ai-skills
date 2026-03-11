@@ -1,0 +1,5 @@
+{
+  "name": "git-flow",
+  "version": "1.0.0",
+  "description": "Git-flow branching model with raw git commands, --no-ff merges, automatic version tagging, conventional commits, and ticket ID branch naming."
+}
