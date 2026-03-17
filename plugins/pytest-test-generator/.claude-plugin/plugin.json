@@ -1,0 +1,5 @@
+{
+  "name": "pytest-test-generator",
+  "version": "1.0.0",
+  "description": "Generate pytest unit tests with mock management. Covers domain entities, application services, and driving adapters without hitting databases or external services."
+}

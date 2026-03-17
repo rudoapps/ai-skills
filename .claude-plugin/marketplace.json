@@ -15,6 +15,18 @@
       "source": "./plugins/hexagonal-python",
       "description": "Hexagonal architecture (Ports & Adapters) for Python projects using FastAPI for driving and Django for driven (ORM, admin, migrations).",
       "version": "1.0.0"
+    },
+    {
+      "name": "pytest-test-generator",
+      "source": "./plugins/pytest-test-generator",
+      "description": "Generate pytest unit tests with mock management. Isolated tests for domain entities, application services, and driving adapters without databases or external services.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "java-spring-boot-conventions",
+      "source": "./plugins/java-spring-boot-conventions",
+      "description": "Get best practices for developing applications with Spring Boot using Java.",
+      "version": "1.0.0"
     }
   ]
 }
